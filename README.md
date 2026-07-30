@@ -12,5 +12,4 @@ Just an old chunk of coal who likes seeing things work.
 ## 📬 Social:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/bridgnanan)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bridgnanan)
-![Discord](https://img.shields.io/badge/Discord-@taydripper-5865F2?style=for-the-badge&logo=discord&logoColor=white)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ethanashtonbridgnanan/)
